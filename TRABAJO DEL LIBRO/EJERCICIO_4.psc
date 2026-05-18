@@ -1,0 +1,5 @@
+Algoritmo EJERCICIO_4
+	LEER R
+	AREA=PI*R*R
+	ESCRIBIR AREA
+FinAlgoritmo

@@ -1,0 +1,9 @@
+Algoritmo EJERCICIO_2
+	LEER C1
+	LEER C2
+	LEER C3
+	LEER C4
+	S=C1+C2+C3+C3+C4
+	P=S/4
+	ESCRIBIR P
+FinAlgoritmo

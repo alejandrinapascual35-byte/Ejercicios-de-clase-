@@ -1,0 +1,5 @@
+Algoritmo EJERCICIO_10
+	LEER CM
+	PG=CM/0.0254
+	ESCRIBIR PG
+FinAlgoritmo

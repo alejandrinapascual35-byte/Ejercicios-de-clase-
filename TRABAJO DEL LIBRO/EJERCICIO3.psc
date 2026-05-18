@@ -1,0 +1,6 @@
+Algoritmo EJERCICIO3
+	LEER A
+	LEER B
+	AREA<-B*A
+	ESCRIBIR AREA
+FinAlgoritmo

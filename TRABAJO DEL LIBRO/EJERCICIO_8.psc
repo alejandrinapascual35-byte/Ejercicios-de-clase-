@@ -1,0 +1,10 @@
+Algoritmo EJERCICIO_8
+	LEER X1
+	LEER Y1
+	LEER X2
+	LEER Y2
+	X=X2-X1
+	Y3=Y2-Y1
+	D=(X*X+Y3*Y3)
+	ESCRIBIR D
+FinAlgoritmo

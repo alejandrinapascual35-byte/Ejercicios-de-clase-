@@ -1,0 +1,9 @@
+Algoritmo EJERCICIO_5
+	LEER A
+	LEER B
+	LEER C
+	AT=(B*(A-C))/2
+	AR=B*C
+	AREA=AT+AR
+	ESCRIBIR AREA
+FinAlgoritmo

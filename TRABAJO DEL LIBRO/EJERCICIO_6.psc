@@ -1,0 +1,9 @@
+Algoritmo EJERCICIO_6
+	LEER R
+	LEER H
+	C=(H*H-R*R)
+	AT=2*(R*C)/2
+	AC=(PI*R*R)/2
+	AREA=AT+AC
+	ESCRIBIR AREA
+FinAlgoritmo

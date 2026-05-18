@@ -1,0 +1,6 @@
+Algoritmo EJERCICIO_9
+	LEER HT
+	LEER PH
+	SS=HT+PH
+	ESCRIBIR SS
+FinAlgoritmo

@@ -1,0 +1,7 @@
+Algoritmo EJERCICIO_7
+	LEER L
+	LEER PG
+	TG=(L/3.785)
+	GA=PG+TG
+	ESCRIBIR GA
+FinAlgoritmo
